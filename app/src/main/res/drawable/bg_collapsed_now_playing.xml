@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Background-integrated compact player. Transparent at its upper edge and
+    only lightly shaded at the bottom, so the active photo remains continuous
+    behind the controls instead of appearing inside a separate card.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="#00050A10"
+        android:centerColor="#10050A10"
+        android:endColor="#30050A10"
+        android:type="linear" />
+</shape>
